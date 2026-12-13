@@ -1,0 +1,63 @@
+
+/* Body Background */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e0f2fe, #f0f9ff);
+    color: #333;
+}
+
+/* Header Background */
+header {
+    background: linear-gradient(90deg, #141e30, #243b55);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Main Section */
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* About Section */
+section {
+    background: linear-gradient(135deg, #ffffff, #eaf4ff);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+section h2 {
+    color: #1e3a5f;
+}
+
+/* Paragraph */
+section p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Footer Background */
+footer {
+    background: linear-gradient(90deg, #141e30, #243b55);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
